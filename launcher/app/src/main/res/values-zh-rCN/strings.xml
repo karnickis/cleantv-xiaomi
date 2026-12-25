@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">输入</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">以太网</string>
+    <string name="offline">无网络</string>
+    <string name="live_tv">直播电视</string>
+    <string name="av">AV</string>
+    <string name="all_apps">所有应用</string>
+    <string name="icons">图标</string>
+    <string name="icons_title">主屏幕图标</string>
+    <string name="icons_hint">OK — 添加或移除  ·  ◀ ▶ — 调整顺序  ·  返回 — 退出</string>
+    <string name="icons_on_home">在主屏幕</string>
+    <string name="icons_add">添加到主屏幕</string>
+    <string name="icons_min_toast">主屏幕至少保留一个图标</string>
+    <string name="icons_max_toast">主屏幕最多 6 个图标</string>
+</resources>

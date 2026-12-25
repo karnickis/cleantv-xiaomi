@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">Wejścia</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">Ethernet</string>
+    <string name="offline">Brak sieci</string>
+    <string name="live_tv">Telewizja na żywo</string>
+    <string name="av">AV</string>
+    <string name="all_apps">Wszystkie aplikacje</string>
+    <string name="icons">Ikony</string>
+    <string name="icons_title">Ikony ekranu głównego</string>
+    <string name="icons_hint">OK — dodaj lub usuń  ·  ◀ ▶ — zmień kolejność  ·  Wstecz — wyjdź</string>
+    <string name="icons_on_home">Na ekranie głównym</string>
+    <string name="icons_add">Dodaj do ekranu głównego</string>
+    <string name="icons_min_toast">Na ekranie głównym musi zostać co najmniej jedna ikona</string>
+    <string name="icons_max_toast">Maksymalnie 6 ikon na ekranie głównym</string>
+</resources>

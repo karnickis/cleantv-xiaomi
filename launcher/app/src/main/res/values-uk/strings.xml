@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">Входи</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">Ethernet</string>
+    <string name="offline">Немає мережі</string>
+    <string name="live_tv">Ефірне ТБ</string>
+    <string name="av">AV</string>
+    <string name="all_apps">Усі застосунки</string>
+    <string name="icons">Іконки</string>
+    <string name="icons_title">Іконки на головній</string>
+    <string name="icons_hint">OK — додати або прибрати  ·  ◀ ▶ — порядок  ·  Назад — вихід</string>
+    <string name="icons_on_home">На головній</string>
+    <string name="icons_add">Додати на головну</string>
+    <string name="icons_min_toast">На головній має залишитися хоча б одна іконка</string>
+    <string name="icons_max_toast">Максимум 6 іконок на головній</string>
+</resources>

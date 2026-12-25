@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">Eingänge</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">Ethernet</string>
+    <string name="offline">Offline</string>
+    <string name="live_tv">Live-TV</string>
+    <string name="av">AV</string>
+    <string name="all_apps">Alle Apps</string>
+    <string name="icons">Symbole</string>
+    <string name="icons_title">Startbildschirm-Symbole</string>
+    <string name="icons_hint">OK — hinzufügen oder entfernen  ·  ◀ ▶ — Reihenfolge  ·  Zurück — beenden</string>
+    <string name="icons_on_home">Auf dem Startbildschirm</string>
+    <string name="icons_add">Zum Startbildschirm hinzufügen</string>
+    <string name="icons_min_toast">Mindestens ein Symbol muss auf dem Startbildschirm bleiben</string>
+    <string name="icons_max_toast">Maximal 6 Symbole auf dem Startbildschirm</string>
+</resources>

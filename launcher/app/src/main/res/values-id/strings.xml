@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">Masukan</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">Ethernet</string>
+    <string name="offline">Offline</string>
+    <string name="live_tv">TV Langsung</string>
+    <string name="av">AV</string>
+    <string name="all_apps">Semua aplikasi</string>
+    <string name="icons">Ikon</string>
+    <string name="icons_title">Ikon beranda</string>
+    <string name="icons_hint">OK — tambah atau hapus  ·  ◀ ▶ — ubah urutan  ·  Kembali — keluar</string>
+    <string name="icons_on_home">Di beranda</string>
+    <string name="icons_add">Tambah ke beranda</string>
+    <string name="icons_min_toast">Minimal satu ikon harus tetap di beranda</string>
+    <string name="icons_max_toast">Maksimal 6 ikon di beranda</string>
+</resources>

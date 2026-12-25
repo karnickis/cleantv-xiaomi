@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">المدخلات</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">إيثرنت</string>
+    <string name="offline">لا يوجد اتصال</string>
+    <string name="live_tv">البث المباشر</string>
+    <string name="av">AV</string>
+    <string name="all_apps">كل التطبيقات</string>
+    <string name="icons">الأيقونات</string>
+    <string name="icons_title">أيقونات الشاشة الرئيسية</string>
+    <string name="icons_hint">OK — إضافة أو إزالة  ·  ◀ ▶ — إعادة الترتيب  ·  رجوع — خروج</string>
+    <string name="icons_on_home">في الرئيسية</string>
+    <string name="icons_add">إضافة إلى الرئيسية</string>
+    <string name="icons_min_toast">يجب أن يبقى أيقونة واحدة على الأقل في الرئيسية</string>
+    <string name="icons_max_toast">بحد أقصى 6 أيقونات في الرئيسية</string>
+</resources>

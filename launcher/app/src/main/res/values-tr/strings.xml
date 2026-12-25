@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">Girişler</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">Ethernet</string>
+    <string name="offline">Çevrimdışı</string>
+    <string name="live_tv">Canlı TV</string>
+    <string name="av">AV</string>
+    <string name="all_apps">Tüm uygulamalar</string>
+    <string name="icons">Simgeler</string>
+    <string name="icons_title">Ana ekran simgeleri</string>
+    <string name="icons_hint">OK — ekle veya kaldır  ·  ◀ ▶ — sırala  ·  Geri — çık</string>
+    <string name="icons_on_home">Ana ekranda</string>
+    <string name="icons_add">Ana ekrana ekle</string>
+    <string name="icons_min_toast">Ana ekranda en az bir simge kalmalı</string>
+    <string name="icons_max_toast">Ana ekranda en fazla 6 simge</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">Đầu vào</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">Ethernet</string>
+    <string name="offline">Ngoại tuyến</string>
+    <string name="live_tv">Truyền hình trực tiếp</string>
+    <string name="av">AV</string>
+    <string name="all_apps">Tất cả ứng dụng</string>
+    <string name="icons">Biểu tượng</string>
+    <string name="icons_title">Biểu tượng trang chủ</string>
+    <string name="icons_hint">OK — thêm hoặc xóa  ·  ◀ ▶ — sắp xếp  ·  Quay lại — thoát</string>
+    <string name="icons_on_home">Trên trang chủ</string>
+    <string name="icons_add">Thêm vào trang chủ</string>
+    <string name="icons_min_toast">Phải giữ lại ít nhất một biểu tượng trên trang chủ</string>
+    <string name="icons_max_toast">Tối đa 6 biểu tượng trên trang chủ</string>
+</resources>

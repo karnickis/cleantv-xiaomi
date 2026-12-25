@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">入力</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">イーサネット</string>
+    <string name="offline">オフライン</string>
+    <string name="live_tv">ライブ TV</string>
+    <string name="av">AV</string>
+    <string name="all_apps">すべてのアプリ</string>
+    <string name="icons">アイコン</string>
+    <string name="icons_title">ホームのアイコン</string>
+    <string name="icons_hint">OK — 追加/削除  ·  ◀ ▶ — 並べ替え  ·  戻る — 終了</string>
+    <string name="icons_on_home">ホームに表示</string>
+    <string name="icons_add">ホームに追加</string>
+    <string name="icons_min_toast">ホームには少なくとも 1 つのアイコンが必要です</string>
+    <string name="icons_max_toast">ホームに置けるアイコンは最大 6 個です</string>
+</resources>

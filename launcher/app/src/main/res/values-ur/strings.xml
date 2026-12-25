@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">ان پٹ</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">ایتھرنیٹ</string>
+    <string name="offline">نیٹ ورک نہیں</string>
+    <string name="live_tv">لائیو ٹی وی</string>
+    <string name="av">AV</string>
+    <string name="all_apps">تمام ایپس</string>
+    <string name="icons">آئیکنز</string>
+    <string name="icons_title">ہوم آئیکنز</string>
+    <string name="icons_hint">OK — شامل یا ہٹائیں  ·  ◀ ▶ — ترتیب بدلیں  ·  واپس — باہر نکلیں</string>
+    <string name="icons_on_home">ہوم پر</string>
+    <string name="icons_add">ہوم پر شامل کریں</string>
+    <string name="icons_min_toast">ہوم پر کم از کم ایک آئیکن رہنا چاہیے</string>
+    <string name="icons_max_toast">ہوم پر زیادہ سے زیادہ 6 آئیکنز</string>
+</resources>

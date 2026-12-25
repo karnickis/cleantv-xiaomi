@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">Ingangen</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">Ethernet</string>
+    <string name="offline">Offline</string>
+    <string name="live_tv">Live-tv</string>
+    <string name="av">AV</string>
+    <string name="all_apps">Alle apps</string>
+    <string name="icons">Pictogrammen</string>
+    <string name="icons_title">Startpictogrammen</string>
+    <string name="icons_hint">OK — toevoegen of verwijderen  ·  ◀ ▶ — volgorde  ·  Terug — afsluiten</string>
+    <string name="icons_on_home">Op startscherm</string>
+    <string name="icons_add">Toevoegen aan startscherm</string>
+    <string name="icons_min_toast">Er moet minstens één pictogram op het startscherm blijven</string>
+    <string name="icons_max_toast">Maximaal 6 pictogrammen op het startscherm</string>
+</resources>

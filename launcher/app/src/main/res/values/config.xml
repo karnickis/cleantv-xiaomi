@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tiles per row, for the dock and the grid below it. -->
+    <integer name="columns">3</integer>
+
+    <!-- Dock apps, left to right, by package name. Missing packages are skipped.
+         The skill replaces this list with the user's answer. -->
+    <string-array name="dock_apps">
+        <item>com.ott_play</item>
+        <item>org.smarttube.stable</item>
+        <item>free.zona</item>
+    </string-array>
+
+    <!-- App that plays the tuner (Live TV entry of the Inputs menu). Find it with:
+         cmd package query-activities -a android.intent.action.VIEW -t vnd.android.cursor.dir/channel
+         MediaTek: com.mediatek.wwtv.tvcenter, AOSP: com.android.tv, Google: com.google.android.tv -->
+    <string name="live_tv_package"></string>
+
+    <!-- Apps that need a DPI bypass. Before one of them opens, the launcher starts ByeByeDPI
+         (io.github.romanvht.byedpi); when Home comes back, it stops it. Empty list = off.
+         Set ByeByeDPI's app filter to a whitelist of the same apps so other traffic skips it. -->
+    <string-array name="dpi_apps" />
+    <string name="dpi_toggle">io.github.romanvht.byedpi/.activities.ToggleActivity</string>
+    <!-- Time for the bypass VPN to come up before the app opens. -->
+    <integer name="dpi_delay_ms">700</integer>
+
+    <!-- Packages never shown in the grid. -->
+    <string-array name="hidden_apps">
+        <item>com.android.tv.settings</item>
+        <item>com.xiaomi.mitv.smartshare</item>
+        <item>com.lonelycatgames.Xplore</item>
+        <item>com.spocky.projengmenu</item>
+        <item>com.mitv.tvhome.atv</item>
+        <item>com.mitv.tvhome.mitvplus</item>
+        <item>com.mitv.tvhome.michannel</item>
+        <item>se.mtg.freetv.tv3_lt</item>
+        <item>com.google.android.videos</item>
+        <item>com.android.vending</item>
+    </string-array>
+
+    <!-- Background pictures: put JPG/PNG/WEBP files into
+         /sdcard/Android/data/com.cleantv.launcher/files/wallpapers/ and they rotate by name.
+         A single /sdcard/Android/data/com.cleantv.launcher/files/wallpaper.jpg still works as a fallback.
+         Without any picture the background stays pitch black. -->
+    <string name="wallpaper_file">wallpaper.jpg</string>
+    <!-- 0..255, darkens the wallpaper so text stays readable. -->
+    <integer name="wallpaper_dim">140</integer>
+    <!-- Seconds each background picture stays on screen (0 = no automatic change; Home also advances it). -->
+    <integer name="wallpaper_interval_sec">15</integer>
+    <!-- Download the curated daily Bing wallpapers (8 per day, 1920x1080) into the app cache and rotate
+         them together with the local pictures. Needs INTERNET; falls back to local ones when offline. -->
+    <bool name="online_wallpapers">true</bool>
+    <!-- true: square glass icon tiles (the app icon itself, no wide banner cards) and no dock band,
+         so the wallpaper shows around the icons. false: the original wide banner cards in a dark band. -->
+    <bool name="tiles_no_background">true</bool>
+
+    <!-- Variable font in assets/, and the weights used for each text style. -->
+    <string name="font_file">fonts/Onest.ttf</string>
+    <integer name="clock_weight">200</integer>
+    <integer name="title_weight">300</integer>
+    <integer name="body_weight">400</integer>
+</resources>

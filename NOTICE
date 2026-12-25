@@ -1,0 +1,15 @@
+CleanXiaomiTV (this repository) is a modified version of the launcher from CleanTV
+(https://github.com/JohnWayneeee/cleantv), MIT License, Copyright (c) 2026 JohnWayneeee.
+CleanTV in turn builds on the Apple TV style launcher design of CleanYourTV
+(https://github.com/Gathin23/cleanyourtv) by Gathin (MIT License, Copyright (c) 2026 Gathin).
+
+The Onest font in launcher/app/src/main/assets/fonts/ is licensed under the SIL Open Font
+License 1.1 (see OFL.txt next to it).
+
+Fallback wallpaper photos in launcher/app/src/main/assets/wallpapers/ come from Picsum
+(https://picsum.photos, photos from Unsplash, Unsplash License) and are resized/re-encoded.
+Daily online wallpapers are downloaded at runtime from Bing (Microsoft) and are not part of
+this repository.
+
+This repository contains only the launcher source: no TV backups, ADB keys or device
+identifiers.

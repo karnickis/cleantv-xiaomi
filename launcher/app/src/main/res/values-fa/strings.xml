@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanXiaomiTV</string>
+    <string name="inputs">ورودی‌ها</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="ethernet">اترنت</string>
+    <string name="offline">بدون اتصال</string>
+    <string name="live_tv">تلویزیون زنده</string>
+    <string name="av">AV</string>
+    <string name="all_apps">همه برنامه‌ها</string>
+    <string name="icons">نمادها</string>
+    <string name="icons_title">نمادهای صفحه اصلی</string>
+    <string name="icons_hint">OK — افزودن یا حذف  ·  ◀ ▶ — تغییر ترتیب  ·  بازگشت — خروج</string>
+    <string name="icons_on_home">در صفحه اصلی</string>
+    <string name="icons_add">افزودن به صفحه اصلی</string>
+    <string name="icons_min_toast">باید حداقل یک نماد در صفحه اصلی بماند</string>
+    <string name="icons_max_toast">حداکثر ۶ نماد در صفحه اصلی</string>
+</resources>
